@@ -1,6 +1,6 @@
 ### Hi, I'm Angelo Palpalatoc
 
-Full-Stack & AI Software Engineer based in the Philippines (**BS Computer Engineering, Cum Laude — PUP**). I build production web apps, REST APIs, automated QA suites, and interactive AI/browser tools end-to-end.
+Full-Stack & AI Software Engineer based in the Philippines (**BS Computer Engineering, Cum Laude — PUP**). I build production web applications, REST APIs, offline-first PWAs, and AI/OCR document workflows end-to-end.
 
 <p align="left">
   <a href="https://angelo-palpalatoc.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live_Site-0F172A?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -14,20 +14,22 @@ Full-Stack & AI Software Engineer based in the Philippines (**BS Computer Engine
 
 | Project | What It Does | Core Stack | Try It |
 | :--- | :--- | :--- | :--- |
-| **[Orbit Sling](https://github.com/Angelo-Palpalatoc/orbit-sling)** | 60fps HTML5 Canvas orbital physics arcade game with Endless mode, 50-Sector Campaign, procedural Web Audio, share cards, and PWA/Android packaging. | `TypeScript` `Vite` `Canvas 2D` `Web Audio` `Capacitor` | [![Play Live](https://img.shields.io/badge/Play-Live_Demo-0EA5E9?style=flat-square)](https://orbit-sling-gamma.vercel.app/)<br>[Source](https://github.com/Angelo-Palpalatoc/orbit-sling) |
-| **[DocRename AI](https://github.com/Angelo-Palpalatoc/doc-rename-ai)** | Hybrid OCR & intelligent document auto-renaming workspace using SHA-256 deduplication, PyMuPDF + RapidOCR, deterministic rules, and optional structured LLM fallback. | `Next.js` `TypeScript` `FastAPI` `Python` `RapidOCR` | [![Try Live](https://img.shields.io/badge/Try-Live_App-10B981?style=flat-square)](https://doc-rename-ai.vercel.app)<br>[Source](https://github.com/Angelo-Palpalatoc/doc-rename-ai) |
-| **[3D Room Portfolio](https://github.com/Angelo-Palpalatoc/Portfolio)** | Interactive 3D web developer portfolio featuring guided camera navigation, custom HUD, and multi-input accessibility. | `React` `TypeScript` `Vite` `3D Web` | [![Visit Live](https://img.shields.io/badge/Visit-Live_Site-6366F1?style=flat-square)](https://angelo-palpalatoc.vercel.app/)<br>[Source](https://github.com/Angelo-Palpalatoc/Portfolio) |
+| **FindMeWorker** | Hyper-local skilled trades visual directory & map with single-RTT PostGIS nearby search, least-privilege Supabase RLS, privacy location offsets, and a 320px Sharp WebP thumbnail pipeline. | `Next.js 15` `TypeScript` `Supabase` `PostGIS` `Leaflet` `Sharp` | [![Visit Live](https://img.shields.io/badge/Visit-Live_Site-0EA5E9?style=flat-square)](https://findmeworker.com)<br>_Private repo_ |
+| **DigiLog** | 100% offline-first warehouse gate logbook PWA with RAM-only PH ID OCR (LTO, PhilSys, UMID, Passport), EXIF-stripped auto-expiring rider photo proof (RA 10173), IndexedDB, and sanitized `.xlsx` export. | `Next.js 15` `TypeScript` `PWA` `IndexedDB` `Tesseract.js` | [![Open PWA](https://img.shields.io/badge/Open-Live_PWA-F59E0B?style=flat-square)](https://digi-log-ph.vercel.app)<br>_Private repo_ |
+| **[DocRename AI](https://github.com/Angelo-Palpalatoc/doc-rename-ai)** | Hybrid OCR & intelligent document auto-renaming workspace using SHA-256 deduplication, PyMuPDF + RapidOCR (ONNX), deterministic rules, and optional structured LLM fallback (Gemini/OpenAI/Ollama). | `Next.js` `TypeScript` `FastAPI` `Python` `RapidOCR` `Pydantic v2` | [![Try Live](https://img.shields.io/badge/Try-Live_App-10B981?style=flat-square)](https://doc-rename-ai.vercel.app)<br>[Source](https://github.com/Angelo-Palpalatoc/doc-rename-ai) |
+| **[3D Room Portfolio](https://github.com/Angelo-Palpalatoc/Portfolio)** | Interactive room-to-monitor developer portfolio featuring CSS 3D projective homography, Arduino IDE interface, embedded live CV, and multi-input accessibility. | `React` `TypeScript` `Tailwind CSS` `Vite` `Vitest` | [![Visit Live](https://img.shields.io/badge/Visit-Live_Site-6366F1?style=flat-square)](https://angelo-palpalatoc.vercel.app/)<br>[Source](https://github.com/Angelo-Palpalatoc/Portfolio) |
+| **[Orbit Sling](https://github.com/Angelo-Palpalatoc/orbit-sling)** | 60fps HTML5 Canvas orbital physics arcade game with Endless mode, 50-Sector Campaign, procedural Web Audio, share cards, and PWA/Android packaging. | `TypeScript` `Vite` `Canvas 2D` `Web Audio` `Capacitor` | [![Play Live](https://img.shields.io/badge/Play-Live_Demo-EC4899?style=flat-square)](https://orbit-sling-gamma.vercel.app/)<br>[Source](https://github.com/Angelo-Palpalatoc/orbit-sling) |
 
 ---
 
 ### Engineering Experience & Additional Work
-- **Ally Public Adjusting, Inc. (US Remote · Freelance Software Engineer):** Built production features for **Lighthouse** (AI claims & document-processing workspace using React, TypeScript, Redux, FastAPI, PostgreSQL, SSE) plus Playwright/Postman UI & API test suites.
-- **Hooli Software (US Team · SWE Intern):** Shipped Figma-to-React/TypeScript interfaces, authentication modules, and UI fixes in Agile/Scrum workflows.
+- **Ally Public Adjusting, Inc. (US Remote · Freelance Software Engineer):** Owned frontend delivery across 10+ views (156 commits) and contributed across FastAPI + PostgreSQL layers for **Lighthouse** (AI claims & document-processing workspace with RAG-grounded streaming chat, ZIP ingestion, and Playwright/Postman QA suites).
+- **Hooli Software (US Team · SWE Intern):** Shipped responsive Figma-to-React/TypeScript interfaces, authentication modules, and UI fixes across two Agile/Scrum internships.
+- **[Auto Renamer Mobile (Sec Renamer)](https://github.com/Angelo-Palpalatoc/Automated-File-Renaming-System-Using-Optical-Character-Recognition-OCR-):** Offline-first Android document organizer built with Kotlin, Compose Multiplatform, and on-device ML Kit OCR.
 - **[React Redux E-Commerce](https://github.com/Angelo-Palpalatoc/react-redux-ecommerce):** Responsive storefront with Redux Toolkit cart state management.
-- **[Auto Renamer Mobile (SEC Rename)](https://github.com/Angelo-Palpalatoc/Automated-File-Renaming-System-Using-Optical-Character-Recognition-OCR-):** Offline-first Android document organizer using Kotlin, Compose Multiplatform, and on-device ML Kit OCR.
 
 ### Technical Toolkit
-- **Frontend:** React, Next.js, TypeScript, JavaScript (ES6+), Redux Toolkit, Tailwind CSS, HTML5 Canvas
-- **Backend & APIs:** Python, FastAPI, Django, Flask, Node.js, REST APIs, Server-Sent Events (SSE)
-- **QA & Automation:** Playwright, PyTest, Postman, API & Functional Testing
-- **Data, AI & Infra:** PostgreSQL, SQL, Docker, Kubernetes/Containers, Git, RapidOCR, LLM/RAG Workflows
+- **Frontend:** React, Next.js, TypeScript, JavaScript (ES6+), Redux Toolkit, Jotai, Tailwind CSS, PWA / IndexedDB
+- **Backend & APIs:** Python, FastAPI, Node.js, Django, Flask, REST APIs, Server-Sent Events (SSE), Pydantic v2, Zod
+- **Data, AI & OCR:** PostgreSQL, PostGIS, Supabase (RLS), LLM / RAG Workflows, RapidOCR (ONNX), Tesseract.js, ML Kit OCR
+- **QA & Infra:** Playwright, Vitest, PyTest, Postman, Docker, Git / GitHub Actions, Vercel

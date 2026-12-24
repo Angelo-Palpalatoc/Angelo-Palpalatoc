@@ -10,13 +10,19 @@ Full-Stack & AI Software Engineer based in the Philippines (**BS Computer Engine
 
 ---
 
-### Featured Projects (Live & Testable)
+### Main Projects — DocRename AI & FindMeWorker
+
+**[DocRename AI](https://doc-rename-ai.vercel.app)** turns document contents into meaningful filenames using OCR, deterministic rules, and optional LLM fallback. **[FindMeWorker](https://findmeworker.com)** helps people discover nearby skilled workers through a map and visual portfolios.
+
+DigiLog is a supporting project demonstrating offline workflows and on-device OCR.
+
+### Project Details (Live & Testable)
 
 | Project | What It Does | Core Stack | Try It |
 | :--- | :--- | :--- | :--- |
+| **[DocRename AI](https://github.com/Angelo-Palpalatoc/doc-rename-ai)** | Hybrid OCR & intelligent document auto-renaming workspace using SHA-256 deduplication, PyMuPDF + RapidOCR (ONNX), deterministic rules, and optional structured LLM fallback (Gemini/OpenAI/Ollama). | `Next.js` `TypeScript` `FastAPI` `Python` `RapidOCR` `Pydantic v2` | [![Try Live](https://img.shields.io/badge/Try-Live_App-10B981?style=flat-square)](https://doc-rename-ai.vercel.app)<br>[Source](https://github.com/Angelo-Palpalatoc/doc-rename-ai) |
 | **FindMeWorker** | Hyper-local skilled trades visual directory & map with single-RTT PostGIS nearby search, least-privilege Supabase RLS, privacy location offsets, and a 320px Sharp WebP thumbnail pipeline. | `Next.js 15` `TypeScript` `Supabase` `PostGIS` `Leaflet` `Sharp` | [![Visit Live](https://img.shields.io/badge/Visit-Live_Site-0EA5E9?style=flat-square)](https://findmeworker.com)<br>_Private repo_ |
 | **DigiLog** | 100% offline-first warehouse gate logbook PWA with RAM-only PH ID OCR (LTO, PhilSys, UMID, Passport), EXIF-stripped auto-expiring rider photo proof (RA 10173), IndexedDB, and sanitized `.xlsx` export. | `Next.js 15` `TypeScript` `PWA` `IndexedDB` `Tesseract.js` | [![Open PWA](https://img.shields.io/badge/Open-Live_PWA-F59E0B?style=flat-square)](https://digi-log-ph.vercel.app)<br>_Private repo_ |
-| **[DocRename AI](https://github.com/Angelo-Palpalatoc/doc-rename-ai)** | Hybrid OCR & intelligent document auto-renaming workspace using SHA-256 deduplication, PyMuPDF + RapidOCR (ONNX), deterministic rules, and optional structured LLM fallback (Gemini/OpenAI/Ollama). | `Next.js` `TypeScript` `FastAPI` `Python` `RapidOCR` `Pydantic v2` | [![Try Live](https://img.shields.io/badge/Try-Live_App-10B981?style=flat-square)](https://doc-rename-ai.vercel.app)<br>[Source](https://github.com/Angelo-Palpalatoc/doc-rename-ai) |
 | **[3D Room Portfolio](https://github.com/Angelo-Palpalatoc/Portfolio)** | Interactive room-to-monitor developer portfolio featuring CSS 3D projective homography, Arduino IDE interface, embedded live CV, and multi-input accessibility. | `React` `TypeScript` `Tailwind CSS` `Vite` `Vitest` | [![Visit Live](https://img.shields.io/badge/Visit-Live_Site-6366F1?style=flat-square)](https://angelo-palpalatoc.vercel.app/)<br>[Source](https://github.com/Angelo-Palpalatoc/Portfolio) |
 | **[Orbit Sling](https://github.com/Angelo-Palpalatoc/orbit-sling)** | 60fps HTML5 Canvas orbital physics arcade game with Endless mode, 50-Sector Campaign, procedural Web Audio, share cards, and PWA/Android packaging. | `TypeScript` `Vite` `Canvas 2D` `Web Audio` `Capacitor` | [![Play Live](https://img.shields.io/badge/Play-Live_Demo-EC4899?style=flat-square)](https://orbit-sling-gamma.vercel.app/)<br>[Source](https://github.com/Angelo-Palpalatoc/orbit-sling) |
 
